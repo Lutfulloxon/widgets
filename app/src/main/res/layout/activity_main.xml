@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/lock_background"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <!-- LOCK ICON -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_lock"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="Lock Icon" />
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔒 TELEFON QULFLANGAN"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"
+        android:textAlignment="center" />
+
+    <!-- SUBTITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Davom etish uchun parolni kiriting"
+        android:textSize="16sp"
+        android:textColor="#CCFFFFFF"
+        android:layout_marginBottom="32dp"
+        android:textAlignment="center" />
+
+    <!-- STATUS TEXT -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="STATUS: YUKLANMOQDA..."
+        android:textSize="14sp"
+        android:textColor="#FFFF9800"
+        android:layout_marginBottom="24dp"
+        android:textAlignment="center"
+        android:background="#33000000"
+        android:padding="8dp"
+        android:textStyle="bold" />
+
+    <!-- PASSWORD INPUT CONTAINER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#33FFFFFF"
+        android:padding="24dp"
+        android:layout_marginBottom="32dp">
+
+        <!-- PASSWORD LABEL -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PAROL:"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- PASSWORD INPUT -->
+        <EditText
+            android:id="@+id/passwordInput"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Parolni kiriting (0000)"
+            android:textColorHint="#99FFFFFF"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/input_background"
+            android:padding="16dp"
+            android:inputType="numberPassword"
+            android:maxLength="10"
+            android:textAlignment="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- UNLOCK BUTTON -->
+        <Button
+            android:id="@+id/unlockButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🔓 QULFNI OCHISH"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_background"
+            android:elevation="4dp" />
+
+    </LinearLayout>
+
+    <!-- WARNING TEXT -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚠️ OGOHLANTIRISH ⚠️\nBu dastur telefon xavfsizligi uchun mo'ljallangan.\nFaqat ruxsat etilgan foydalanuvchilar kirishi mumkin."
+        android:textSize="12sp"
+        android:textColor="#FFFF5722"
+        android:textAlignment="center"
+        android:background="#33000000"
+        android:padding="12dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- DEVELOPER INFO -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ultimate Screen Lock v1.0\nDeveloped with Android Native"
+        android:textSize="10sp"
+        android:textColor="#66FFFFFF"
+        android:textAlignment="center"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>

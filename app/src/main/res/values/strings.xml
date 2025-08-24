@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultimate Screen Lock</string>
+    
+    <!-- Main Activity Strings -->
+    <string name="phone_locked_title">🔒 TELEFON QULFLANGAN</string>
+    <string name="enter_password_subtitle">Davom etish uchun parolni kiriting</string>
+    <string name="password_label">PAROL:</string>
+    <string name="password_hint">Parolni kiriting (0000)</string>
+    <string name="unlock_button">🔓 QULFNI OCHISH</string>
+    
+    <!-- Status Messages -->
+    <string name="status_loading">STATUS: YUKLANMOQDA...</string>
+    <string name="status_device_owner">STATUS: DEVICE OWNER - 99% NAZORAT</string>
+    <string name="status_admin">STATUS: ADMIN - 80% NAZORAT</string>
+    <string name="status_normal">STATUS: ODDIY ILOVA - 50% NAZORAT</string>
+    
+    <!-- Toast Messages -->
+    <string name="device_admin_enabled">Device Admin yoqildi!</string>
+    <string name="device_admin_disabled">Device Admin o\'chirildi!</string>
+    <string name="wrong_password">Noto\'g\'ri parol!</string>
+    <string name="phone_unlocked">Telefon qulfi ochildi!</string>
+    <string name="kiosk_mode_enabled">KIOSK MODE YOQILDI - TELEFON BLOKLANDI!</string>
+    <string name="kiosk_mode_disabled">Kiosk mode o\'chirildi</string>
+    
+    <!-- Device Admin Messages -->
+    <string name="device_admin_description">Bu ilova telefon xavfsizligi uchun admin huquqlariga muhtoj</string>
+    <string name="device_admin_disable_warning">OGOHLANTIRISH!\n\nBu ilova telefon xavfsizligi uchun kerak.\nO\'chirishni tavsiya etmaymiz!\n\nAgar o\'chirsangiz, telefon himoyasiz qoladi.</string>
+    
+    <!-- Warning Messages -->
+    <string name="warning_text">⚠️ OGOHLANTIRISH ⚠️\nBu dastur telefon xavfsizligi uchun mo\'ljallangan.\nFaqat ruxsat etilgan foydalanuvchilar kirishi mumkin.</string>
+    
+    <!-- Developer Info -->
+    <string name="developer_info">Ultimate Screen Lock v1.0\nDeveloped with Android Native</string>
+    
+    <!-- Notification -->
+    <string name="notification_title">🔒 Screen Lock Faol</string>
+    <string name="notification_text">Telefon himoyalangan. Parol: 0000</string>
+    <string name="notification_channel_name">Screen Lock Service</string>
+    <string name="notification_channel_description">Screen Lock xizmati ishlayapti</string>
+    
+    <!-- Permissions -->
+    <string name="overlay_permission_required">System overlay ruxsati kerak</string>
+    <string name="device_admin_permission_required">Device admin ruxsati kerak</string>
+    
+    <!-- Error Messages -->
+    <string name="error_device_owner">Device Owner mode xatosi</string>
+    <string name="error_overlay_creation">Overlay yaratishda xato</string>
+    <string name="error_service_start">Service ishga tushirishda xato</string>
+</resources>
